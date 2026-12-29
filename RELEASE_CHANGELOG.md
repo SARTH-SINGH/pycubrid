@@ -1,5 +1,23 @@
 # Changelog
 
+## [1.19.0](https://github.com/cubrid-lab/pycubrid/compare/v1.18.1...v1.19.0) (2026-12-29)
+
+
+### Added
+
+* **aio:** add AsyncConnection.terminate() for cleanup without awaiting ([#1397](https://github.com/cubrid-lab/pycubrid/issues/1397)) ([f035b74](https://github.com/cubrid-lab/pycubrid/commit/f035b74520bea5d280e87b6507bb10575443d698))
+
+
+### Fixed
+
+* commit a text of several statements that the server left open ([#1405](https://github.com/cubrid-lab/pycubrid/issues/1405)) ([81dbd57](https://github.com/cubrid-lab/pycubrid/commit/81dbd57fd4e9492516d9345a92f5fb29ad4aed41))
+* commit an autocommitted CALL before execute() returns ([#1401](https://github.com/cubrid-lab/pycubrid/issues/1401)) ([f512fc9](https://github.com/cubrid-lab/pycubrid/commit/f512fc914e3d884b0165c5731415d180bcedd940))
+
+
+### Documentation
+
+* link the organization PR review standard ([#1384](https://github.com/cubrid-lab/pycubrid/issues/1384)) ([ee91b08](https://github.com/cubrid-lab/pycubrid/commit/ee91b0871b9e43f25f9cd746c4a4f1783e6d659f))
+
 ## [1.18.1](https://github.com/cubrid-lab/pycubrid/compare/v1.18.0...v1.18.1) (2026-12-08)
 
 
