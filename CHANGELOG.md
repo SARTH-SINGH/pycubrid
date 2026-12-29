@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+## [1.19.0] - 2026-12-29
+
 ### Added
 
 - **Async connections:** `AsyncConnection.terminate()` closes a connection without awaiting,
@@ -16,6 +18,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/).
   more than once. With asyncio's own event loops it closes the socket before it returns, also
   when the owning loop is stopped or closed; a transport that exposes no socket closes it when its
   loop next runs (#1395).
+
+* **aio:** add AsyncConnection.terminate() for cleanup without awaiting ([#1397](https://github.com/cubrid-lab/pycubrid/issues/1397)) ([f035b74](https://github.com/cubrid-lab/pycubrid/commit/f035b74520bea5d280e87b6507bb10575443d698))
 
 ### Removed
 
@@ -33,6 +37,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/).
   committed once the rows of the first statement are read, or the cursor or connection is closed.
   A `COMMIT` that fails, or a connection lost before it, raises, also from `close()`; a `commit()` or
   `rollback()` that the server refuses closes the connection, so that nothing commits the text later ([PR #1405](https://github.com/cubrid-lab/pycubrid/pull/1405)) by @yeongseon.
+
+### Documentation
+
+* link the organization PR review standard ([#1384](https://github.com/cubrid-lab/pycubrid/issues/1384)) ([ee91b08](https://github.com/cubrid-lab/pycubrid/commit/ee91b0871b9e43f25f9cd746c4a4f1783e6d659f))
 
 ## [1.18.1] - 2026-12-08
 
