@@ -17,9 +17,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/).
   connection disconnected, invalidates its cursor and schema result handles, and can be called
   more than once. With asyncio's own event loops it closes the socket before it returns, also
   when the owning loop is stopped or closed; a transport that exposes no socket closes it when its
-  loop next runs (#1395).
-
-* **aio:** add AsyncConnection.terminate() for cleanup without awaiting ([#1397](https://github.com/cubrid-lab/pycubrid/issues/1397)) ([f035b74](https://github.com/cubrid-lab/pycubrid/commit/f035b74520bea5d280e87b6507bb10575443d698))
+  loop next runs (#1395, #1397).
 
 ### Removed
 
@@ -38,17 +36,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/).
   A `COMMIT` that fails, or a connection lost before it, raises, also from `close()`; a `commit()` or
   `rollback()` that the server refuses closes the connection, so that nothing commits the text later ([PR #1405](https://github.com/cubrid-lab/pycubrid/pull/1405)) by @yeongseon.
 
-### Documentation
-
-* link the organization PR review standard ([#1384](https://github.com/cubrid-lab/pycubrid/issues/1384)) ([ee91b08](https://github.com/cubrid-lab/pycubrid/commit/ee91b0871b9e43f25f9cd746c4a4f1783e6d659f))
-
-## [1.18.1] - 2026-12-08
-
-### Fixed
-
 - Unsupported parameter errors now identify the rejected Python type in literal
   and prepared binding, without including SQL or parameter values. The exception
   class and accepted parameter types are unchanged (#1378, #1379).
+
+### Documentation
+
+* link the organization PR review standard ([#1384](https://github.com/cubrid-lab/pycubrid/issues/1384)) ([ee91b08](https://github.com/cubrid-lab/pycubrid/commit/ee91b0871b9e43f25f9cd746c4a4f1783e6d659f))
 
 ## [1.18.0] - 2026-12-05
 
